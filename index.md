@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Inicio
+title: Percy de las Casas J.
 ---
 
 # Bienvenido a mi página web
